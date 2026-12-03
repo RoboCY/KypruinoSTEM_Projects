@@ -21,7 +21,7 @@ kypruino-stem-projects/
 ├── 03-tilt-glow/
 ├── 04-star-saver/
 ├── 05-tap-vault/
-├── 06-sonic-sphere/
+├── 06-poly-sonic/
 ├── 07-plant-pal/
 ├── 08-mini-greenhouse/
 ├── 09-balance-bot/
@@ -108,8 +108,8 @@ Each project folder follows the same pattern: `README.md`, `code/`, `stl/`, `ima
 
 ---
 
-### `06-sonic-sphere/`
-**SonicSphere — Kypruino Mini Theremin** — A gesture-played instrument in a spherical shell. Hand distance from an ultrasonic sensor maps to chromatic notes from C4 to C6, with stability filtering so notes do not jump. A potentiometer sets vibrato depth. Sound comes from the onboard buzzer via `tone()`.
+### `06-poly-sonic/`
+**PolySonic — Kypruino Mini Theremin** — A gesture-played instrument in a polyhedral shell. Hand distance from an ultrasonic sensor maps to chromatic notes from C4 to C6, with stability filtering so notes do not jump. A potentiometer sets vibrato depth. Sound comes from the onboard buzzer via `tone()`.
 
 | | |
 |---|---|
@@ -117,8 +117,8 @@ Each project folder follows the same pattern: `README.md`, `code/`, `stl/`, `ima
 | **Wiring** | HC-SR04 VCC → 5V · GND → GND · TRIG → D4 · ECHO → D5<br>Pot S → A0 · V → 5V · G → GND · Buzzer → D9 (onboard) |
 | **Libraries** | None — standard Arduino + `math.h` |
 | **Config** | `CLOSE_IS_HIGH`, `MIN_DISTANCE_CM = 5.0`, `MAX_DISTANCE_CM = 50.0` |
-| **Print** | Two-half spherical enclosure with front sensor openings, pot slot and internal board supports |
-| **Guide** | [Read the build](https://robo.com.cy/blogs/blog/kypruino-mini-theremin-ultrasonic-musical-instrument) |
+| **Print** | Two-half polyhedral enclosure with front sensor openings, pot slot and internal board supports |
+| **Guide** | [Read the build](https://robo.com.cy/blogs/blog/how-to-build-polysonic) |
 
 ---
 

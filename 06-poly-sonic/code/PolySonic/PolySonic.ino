@@ -1,8 +1,8 @@
 /*
   ============================================================
-  SonicSphere — Kypruino Mini Theremin
+  PolySonic — Kypruino Mini Theremin
   Part of the Kypruino STEM Projects by ROBO (robo.com.cy)
-  Guide: https://robo.com.cy/blogs/blog/kypruino-mini-theremin-ultrasonic-musical-instrument
+  Guide: https://robo.com.cy/blogs/blog/how-to-build-polysonic
   ============================================================
 
   What this project does:
